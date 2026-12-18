@@ -1,0 +1,1 @@
+Fictional healthcare training data. Initial files represent 2025; daily files are change extracts for Jan 1–3 2026. Keep Jan 2 aside for backfill. Quality test is separate. All emails use example.invalid. Not clinically validated. No real patient data. Preserve folder paths.
